@@ -100,8 +100,8 @@ news-homepage/
 │   ├── index.css
 │   └── main.jsx
 ├── screenshots/
-│   ├── desktop.png
-│   └── mobile.png
+│   ├── desktop.jpg
+│   └── mobile.jpg
 ├── index.html
 ├── package.json
 ├── vite.config.js
