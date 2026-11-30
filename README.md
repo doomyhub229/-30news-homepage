@@ -43,8 +43,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution](YOUR_SOLUTION_URL)
-- Live Site URL: [Live Demo](YOUR_LIVE_SITE_URL)
+- Solution URL: [Frontend Mentor Solution](https://github.com/doomyhub229/-30news-homepage)
+- Live Site URL: [Live Demo](https://doomyhub229.github.io/-30news-homepage/)
 
 ### Features
 
